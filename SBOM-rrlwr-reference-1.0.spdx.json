@@ -1,0 +1,87 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2026-04-02T18:32:31Z",
+    "creators": [
+      "Organization: NXP"
+    ],
+    "licenseListVersion": "3.26"
+  },
+  "name": "rrlwr-reference-1.0",
+  "dataLicense": "CC0-1.0",
+  "hasExtractedLicensingInfos": [
+    {
+      "name": "Public Domain",
+      "licenseId": "LicenseRef-d26bcb7d-5bc8-4f05-8942-a3a42728a2e4",
+      "extractedText": "Public domain code is not subject to any license."
+    }
+  ],
+  "documentNamespace": "https://nxp.com/spdx/392a1cad-b7bd-4240-a251-84090e447273",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-package-392a1cad-b7bd-4240-a251-84090e447273",
+      "name": "rrlwr-reference",
+      "versionInfo": "1.0",
+      "licenseConcluded": "(Apache-2.0)",
+      "licenseDeclared": "(Apache-2.0)",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: rrlwr-reference",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-392a1cad-b7bd-4240-a251-84090e447273---b8ec6855-c81d-4439-a3b1-ffcabbbc3ad3",
+      "name": "pq-crystals/dilithium",
+      "versionInfo": "v3.1",
+      "licenseConcluded": "LicenseRef-d26bcb7d-5bc8-4f05-8942-a3a42728a2e4",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: pq-crystals/dilithium",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-392a1cad-b7bd-4240-a251-84090e447273---582adfdc-e2f7-43ca-983c-6e439eeb42c6",
+      "name": "pq-crystals/kyber",
+      "versionInfo": "v3.0",
+      "licenseConcluded": "LicenseRef-d26bcb7d-5bc8-4f05-8942-a3a42728a2e4",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: pq-crystals",
+      "supplier": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "61d1342f-e98d-4540-909f-b5e03777adbd",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/pq-crystals/kyber@v3.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-392a1cad-b7bd-4240-a251-84090e447273"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-392a1cad-b7bd-4240-a251-84090e447273",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-392a1cad-b7bd-4240-a251-84090e447273---582adfdc-e2f7-43ca-983c-6e439eeb42c6"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-392a1cad-b7bd-4240-a251-84090e447273",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-392a1cad-b7bd-4240-a251-84090e447273---b8ec6855-c81d-4439-a3b1-ffcabbbc3ad3"
+    }
+  ]
+}
