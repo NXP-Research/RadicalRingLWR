@@ -16,8 +16,8 @@
 
 #include "crt.h"
 
-int32_t rrlwr_sign_zetas1[RRLWR_N_MAX] = RRLWR_SIGN_ZETAS1;
-int32_t rrlwr_sign_zetas2[RRLWR_N_MAX] = RRLWR_SIGN_ZETAS2;
+int32_t rrlwr_sign_zetas1[RRLWR_N] = RRLWR_SIGN_ZETAS1;
+int32_t rrlwr_sign_zetas2[RRLWR_N] = RRLWR_SIGN_ZETAS2;
 
 /// @brief Conditional reduction based on the sign bit of r after an addition or subtraction
 /// @param[in] r in [-2*m, 2*m]

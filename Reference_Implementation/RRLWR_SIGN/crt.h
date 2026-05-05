@@ -30,8 +30,8 @@ typedef struct {
   ring_element xp2;
 } ring_elementx2;
 
-extern int32_t rrlwr_sign_zetas1[RRLWR_N_MAX];
-extern int32_t rrlwr_sign_zetas2[RRLWR_N_MAX];
+extern int32_t rrlwr_sign_zetas1[RRLWR_N];
+extern int32_t rrlwr_sign_zetas2[RRLWR_N];
 
 #ifdef __cplusplus
 extern "C"
